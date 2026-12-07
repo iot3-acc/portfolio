@@ -11,47 +11,45 @@ permalink: /cv/
 ---
 
 ## Objective
-One or two sentences: what you are studying, and what you are looking for next.
+I'm a sophomore at Cornell studying Biomedical Engineering, with a particular interest in the medical device and pharmaceutical industries. I'm looking for a Summer 2027 internship or research position where I can gain hands-on experience and learn from experienced engineers and scientists.
 
 ---
 
 ## Education
 - **Cornell University**  
-  *Bachelor of Science in Mechanical and Aerospace Engineering*  
-  Graduation: Month, Year
+  *Bachelor of Science in Biomedical Engineering*  
+  Graduation: May, 2029
 
 ---
 
 ## Skills
-- **Software:** Autodesk Fusion 360, SolidWorks, ANSYS  
-- **Programming:** Python, MATLAB  
-- **Tools:** 3D Printing, Laser Cutting  
+- **Programming:** Python     
 
 ---
 
 ## Projects
-- **Project title**:  
-  *One line about what it was*  
-  - What you did  
-  - What came of it  
+- **Ithaca Gorge Bridge Proposal**:  
+  *Designed a truss idea of a possible pedestrian bridge to help the Ithaca community.*  
+  <!-- - What you did  
+  - What came of it  --!>
 
 ---
 
 ## Work Experience
-- **Company name, Intern**  
-  Month, Year to Month, Year  
-  - What you worked on  
-  - What came of it  
+- **Wheeler Recreation Center, Swim coach and Guard**  
+  May 2024 to August, 2026  
+  - Coached and supervised ~30 swimmers ages 4-13 with skill-focused workouts that improved technique.
+  - Helped younger swimmers get comfortable in the pool and develop new skills. 
 
 ---
 
 ## Achievements & Certifications
-- Certification, issuing organization, year  
+- Lifeguarding, CPR/AED, First Aid, American Red Cross, valid through February 2027 
 
 ---
 
 ## Extracurricular Activities
-- Member of a club or project team  
+- Member of varsity Swim and dive team
 
 ---
 
