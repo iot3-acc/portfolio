@@ -5,6 +5,4 @@ title: Home
 
 ## About me
 
-[A sentence or two about what you study and what you like working on.] [One more
-sentence about what you are looking for: an internship, a research group, a team
-to build things with.]
+I am a student at Cornell University studying Biomedical Engineering and I like applying what I learn in class to real world concepts. I am looking for an internship that allows me to get more exposure in my field. With biomedical engineering, there are many routes that can be taken such as lab work or work with prostetics, so I am hoping to get more experience in either of them in order to have a better idea of what I want long term. 
