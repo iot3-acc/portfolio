@@ -30,8 +30,7 @@ I'm a sophomore at Cornell studying Biomedical Engineering, with a particular in
 ## Projects
 - **Ithaca Gorge Bridge Proposal**:  
   *Designed a truss idea of a possible pedestrian bridge to help the Ithaca community.*  
-  <!-- - What you did  
-  - What came of it  --!>
+ 
 
 ---
 
