@@ -9,6 +9,7 @@
 # Site Settings
 title.                   : Isabela Teixeira
 name                     : Isabela Teixeira
+baseurl : /portfolio
 # One line about you. It appears under your name on the home page, and it is
 # what search engines and messaging apps show when someone shares your link.
 description              : "Biomedical engineering student at Cornell who enjoys learning about how biology and engineering cross paths."
