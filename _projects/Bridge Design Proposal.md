@@ -2,9 +2,8 @@
 layout: project
 title: Bridge Design Proposal
 description: Bridge design for pedestrians crossing Cornell Gorge
+permalink: /projects/bridge-design-proposal/
 technologies:
-  - MATLAB
-  - Python
 featured: false   # change to true to always show this project on your home page
 image: /assets/images/right-triangle-pic.png
 imagealt: A right triangle to symbolize a truss. 
