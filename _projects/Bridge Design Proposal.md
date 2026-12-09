@@ -9,4 +9,4 @@ image: /assets/images/right-triangle-pic.png
 imagealt: A right triangle to symbolize a truss. 
 ---
 
-<embed src="/assets/Portfolio%20Project.pdf" type="application/pdf" width="100%" height="600px" />
+<embed src="/portfolio/assets/Portfolio%20Project.pdf" type="application/pdf" width="100%" height="600px" />
